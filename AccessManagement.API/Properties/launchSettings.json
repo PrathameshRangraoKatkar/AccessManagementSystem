@@ -1,0 +1,13 @@
+{
+  "profiles": {
+    "AccessManagement.API": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "launchUrl": "swagger",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:59995;http://localhost:59996"
+    }
+  }
+}
